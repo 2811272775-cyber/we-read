@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>划线理由助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <div>
+        <h1>划线理由助手</h1>
+        <p>给划线补一句理由。</p>
+      </div>
+      <span class="count" id="count">0</span>
+    </header>
+
+    <section class="actions">
+      <button id="capture" type="button">记录当前选中</button>
+      <button id="exportJson" type="button">导出 JSON</button>
+      <button id="exportCsv" type="button">导出 CSV</button>
+    </section>
+
+    <section class="hint">
+      <strong>读书时：</strong>选中一句话，等微信读书黑色菜单出现，点旁边的“理由”。
+    </section>
+
+    <section class="status" id="status" aria-live="polite"></section>
+
+    <section class="list" id="list"></section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+# Default deny: this workspace contains private resumes, reading exports,
+# analysis data, EPUB extracts, and temporary render artifacts.
+*
+
+# Public project files.
+!.gitignore
+!README.md
+!weread-why-highlight-extension/
+!weread-why-highlight-extension/**
+!global-why-capture-test/
+!global-why-capture-test/**
+
+# Local runtime data.
+global-why-capture-test/notes.json
+global-why-capture-test/*.jsonl
+global-why-capture-test/__pycache__/
+global-why-capture-test/**/*.pyc
+
+# Secrets and local config.
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*secret*
+*secrets*
+*token*
+*cookie*
+*credential*
+*credentials*
+SERVICE_PROFILE.md
+
+# Dependency and build output.
+node_modules/
+dist/
+build/
+out/
+.cache/
+__pycache__/
+*.pyc
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
